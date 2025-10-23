@@ -1,7 +1,7 @@
 '''
 Created on Oct 17, 2018
 
-@author: mluksza
+@author: mluksza shayan 
 '''
 
 import gzip
